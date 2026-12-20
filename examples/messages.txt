@@ -1,0 +1,9 @@
+# Ready-made prefilled messages. Pick one, swap in the business number.
+# Restaurant booking:
+Hi, I saw your Instagram. I want to book a table for tonight.
+# Salon appointment:
+Hello, do you have any appointment available this week?
+# Price enquiry:
+Hi, please send me your price list.
+# Delivery order:
+Hello, I want to place an order for delivery.
